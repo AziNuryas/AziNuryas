@@ -64,7 +64,7 @@
   <a href="https://azinuryas.vercel.app"><img src="https://img.shields.io/badge/Portfolio-D9622B?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="LINK_LINKEDIN_KAMU"><img src="https://img.shields.io/badge/LinkedIn-3E7C7B?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:EMAIL_KAMU@gmail.com"><img src="https://img.shields.io/badge/Gmail-7A2E4A?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="LINK_INSTAGRAM_KAMU"><img src="https://img.shields.io/badge/Instagram-E8A33D?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://www.instagram.com/azinurr_"><img src="https://img.shields.io/badge/Instagram-E8A33D?style=for-the-badge&logo=instagram&logoColor=white" /></a>
   <a href="LINK_TIKTOK_KAMU"><img src="https://img.shields.io/badge/TikTok-2D1B3D?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
 </p>
 
