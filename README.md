@@ -43,8 +43,8 @@
 <h3 align="center">📊 GitHub Analytics</h3>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AziNuryas&show_icons=true&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&icon_color=E8A33D&text_color=FFF3DC&count_private=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&text_color=FFF3DC&langs_count=8" />
+  <img height="165" src="github-readme-stats-sigma-five.vercel.app/api?username=AziNuryas&show_icons=true&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&icon_color=E8A33D&text_color=FFF3DC&count_private=true&include_all_commits=true" />
+  <img height="165" src="github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&text_color=FFF3DC&langs_count=8" />
 </p>
 
 <p align="center">
