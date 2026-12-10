@@ -10,15 +10,18 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-<p align="left">
-  <!-- Ganti atau tambah badge di bawah ini sesuai skill kamu -->
-  <img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<p align="center">
+  <!-- BAGIAN 1: Bahasa Pemrograman & Framework Utama -->
+  <img src="https://skillicons.dev/icons?i=js,ts,python,php,java,html,css,react,vue,nodejs,laravel,express,tailwind,bootstrap" alt="My Skills" />
+  <br>
+  <!-- BAGIAN 2: Tools, Database, & Lainnya -->
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,git,github,vscode,figma,docker,linux,bash,postman,nginx" alt="My Tools" />
 </p>
+
+<br/>
+
+<!-- GARIS PEMISAH KEREN -->
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" alt="line" width="100%" />
 
 ### 📊 GitHub Statistics
 <p align="center">
@@ -26,8 +29,13 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AziNuryas&theme=radical&hide_border=true&background=0D1117" alt="AziNuryas's Streak" height="150" />
 </p>
 
+<p align="center">
+  <!-- Top Languages -->
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+</p>
+
 ### 📫 Let's Connect!
-<p align="left">
+<p align="center">
   <a href="LINK_LINKEDIN_KAMU" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
