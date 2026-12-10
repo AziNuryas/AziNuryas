@@ -25,15 +25,15 @@
 
 ### 📊 GitHub Statistics
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AziNuryas&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="AziNuryas's GitHub Stats" height="150" />
+  <!-- Ganti domain di bawah ini -->
+  <img src="https://gh-stats.com/api?username=AziNuryas&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117" alt="AziNuryas's GitHub Stats" height="150" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=AziNuryas&theme=radical&hide_border=true&background=0D1117" alt="AziNuryas's Streak" height="150" />
 </p>
 
 <p align="center">
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
+  <!-- Ganti domain di bawah ini juga -->
+  <img src="https://gh-stats.com/api/top-langs/?username=AziNuryas&layout=compact&theme=radical&hide_border=true&bg_color=0D1117" alt="Top Languages" />
 </p>
-
 ### 📫 Let's Connect!
 <p align="center">
   <a href="LINK_LINKEDIN_KAMU" target="_blank">
