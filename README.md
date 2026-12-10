@@ -18,10 +18,9 @@
 
 ### 🧑‍💻 About Me
 
-- 🎓 Software Engineering student @ **Politeknik Negeri Indramayu**
-- 🚀 Full stack dev — dari UI sampe deploy ke server sendiri
-- ⚙️ Doyan setup **CI/CD**, Docker, dan Ubuntu server
-- 🎬 Content creator & affiliate di sela-sela ngoding
+- 🎓 Software Engineering 
+- 🚀 Full stack dev 
+- ⚙️ Doyan setup oprek os hp/laptop
 - 🌐 Portfolio: **[azinuryas.vercel.app](https://azinuryas.vercel.app)**
 - ⚡ Fun fact: bug paling susah selalu muncul jam 2 pagi
 
