@@ -43,11 +43,10 @@
 <h3 align="center">📊 GitHub Analytics</h3>
 
 <p align="center">
-  <!-- Ganti domain ke mirror & tambah &v=1 untuk bypass cache -->
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AziNuryas&show_icons=true&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&icon_color=E8A33D&text_color=FFF3DC&count_private=true&include_all_commits=true&v=1" />
+  <<!-- Ganti URL github-readme-stats... menjadi: -->
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=AziNuryas&show_icons=true&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&icon_color=E8A33D&text_color=FFF3DC&count_private=true&include_all_commits=true" />
   
-  <img height="165" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&text_color=FFF3DC&langs_count=8&v=1" />
-</p>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=AziNuryas&layout=compact&hide_border=true&bg_color=30,2D1B3D,7A2E4A&title_color=F4D58D&text_color=FFF3DC&langs_count=8" />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=AziNuryas&hide_border=true&background=30,2D1B3D,7A2E4A&ring=E8A33D&fire=D9622B&currStreakLabel=F4D58D&sideLabels=FFF3DC&currStreakNum=FFF3DC&sideNums=FFF3DC&dates=F4D58D&stroke=E8A33D" />
