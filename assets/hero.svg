@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Azi Nuryas">
 <style>
 .star{fill:#fff7e6;opacity:.25;animation:tw 3s ease-in-out infinite alternate}@keyframes tw{from{opacity:.1}to{opacity:.95}}
-.layer1{animation:drift1 16s ease-in-out infinite alternate}.layer2{animation:drift2 11s ease-in-out infinite alternate}.layer3{animation:drift3 7s ease-in-out infinite alternate}
+.layer1{animation:cam1 18s ease-in-out infinite alternate}.layer2{animation:cam2 14s ease-in-out infinite alternate}.layer3{animation:cam3 10s ease-in-out infinite alternate}@keyframes cam1{from{transform:translate(14px,4px) scale(1.02)}to{transform:translate(-18px,-6px) scale(1.08)}}@keyframes cam2{from{transform:translate(22px,-3px) scale(1.04)}to{transform:translate(-26px,5px) scale(1.11)}}@keyframes cam3{from{transform:translate(30px,5px) scale(1.06)}to{transform:translate(-34px,-7px) scale(1.15)}}
 @keyframes drift1{from{transform:translateX(-4px)}to{transform:translateX(5px)}}@keyframes drift2{from{transform:translate(-7px,2px)}to{transform:translate(8px,-3px)}}@keyframes drift3{from{transform:translate(-10px,-2px)}to{transform:translate(11px,3px)}}
 .name{font:800 78px Inter,Arial,sans-serif;fill:#f5f1e8;letter-spacing:-2px}.role{font:650 28px Inter,Arial,sans-serif;fill:#ffb25e}.sub{font:500 19px Inter,Arial,sans-serif;fill:#cfcabf}.small{font:700 14px ui-monospace,monospace;fill:#8fd8cf;letter-spacing:3px}
 .grid{fill:none;stroke:#9fe8dd;stroke-width:1.15;opacity:.34}.grid2{stroke:#ffb25e;opacity:.2}
 .ringback{fill:none;stroke:#3e7c7b;stroke-width:2;stroke-dasharray:7 10;opacity:.5;animation:dash 16s linear infinite}.ringfront{fill:none;stroke:#ffb25e;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:150 760;opacity:.95;animation:dash 7s linear infinite}
 @keyframes dash{to{stroke-dashoffset:-910}}
-.float{animation:float 6s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.float{transform-origin:925px 182px;animation:float 12s ease-in-out infinite alternate}@keyframes float{from{transform:translate(10px,4px) scale(.98)}to{transform:translate(-16px,-8px) scale(1.06)}}
 .pulse{animation:pulse 2.2s ease-in-out infinite;transform-origin:78px 308px}@keyframes pulse{0%,100%{opacity:.45;transform:scale(.8)}50%{opacity:1;transform:scale(1.4)}}
 .meteor{stroke:#fff3dc;stroke-width:2.4;stroke-linecap:round;opacity:0;animation:meteor 8s ease-in-out infinite}@keyframes meteor{0%,70%{opacity:0;transform:translate(0,0)}76%{opacity:.95}90%,100%{opacity:0;transform:translate(-240px,118px)}}
 .shine{animation:shine 5.5s ease-in-out infinite alternate}@keyframes shine{from{opacity:.22;transform:translateX(-12px)}to{opacity:.55;transform:translateX(14px)}}
@@ -39,9 +39,9 @@
 <path class="ringfront" d="M729 230 A196 66 -14 0 0 1121 134"/>
 <circle r="7" fill="#ffb25e"><animateMotion dur="9s" repeatCount="indefinite" path="M729 230 A196 66 -14 1 0 1121 134 A196 66 -14 1 0 729 230"/></circle>
 <circle r="4" fill="#8fd8cf"><animateMotion dur="14s" begin="-5s" repeatCount="indefinite" path="M1121 134 A196 66 -14 1 0 729 230 A196 66 -14 1 0 1121 134"/></circle>
-<text class="small" x="72" y="76">HELLO, I'M</text><text class="name" x="68" y="154">Azi Nuryas</text>
+<text class="name" x="68" y="154">Azi Nuryas</text>
 <rect x="72" y="178" width="440" height="4" rx="2" fill="url(#line)"/>
 <text class="role" x="72" y="228">Web · Mobile · Applied AI</text>
-<text class="sub" x="72" y="262">D4 Software Engineering student at POLINDRA</text>
-<circle class="pulse" cx="78" cy="308" r="6" fill="#62d6a4"/><text class="sub" x="94" y="315">Open to remote internship, part-time &amp; freelance</text>
+
+
 </g></svg>

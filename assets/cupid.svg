@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="390" height="270" viewBox="0 0 390 270"><style>.bg{fill:url(#bg)}.title{font:800 30px Inter,Arial,sans-serif;fill:#f5f1e8}.desc{font:500 15px Inter,Arial,sans-serif;fill:#cfcabf}.stack{font:700 12.5px ui-monospace,monospace}.border{fill:none;stroke-width:2;stroke-dasharray:14 10;opacity:.7;animation:dash 7s linear infinite}@keyframes dash{to{stroke-dashoffset:-192}}.float{animation:float 4.5s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.scan{animation:scan 3.2s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(-34px);opacity:.25}to{transform:translateY(38px);opacity:.95}}.tw{animation:tw 2.4s ease-in-out infinite alternate}@keyframes tw{from{opacity:.25}to{opacity:1}}.stack{fill:#ff7aa2}.border{stroke:#ff7aa2}</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="270" viewBox="0 0 390 270"><style>.bg{fill:url(#bg)}.title{font:800 30px Inter,Arial,sans-serif;fill:#f5f1e8}.desc{font:500 15px Inter,Arial,sans-serif;fill:#cfcabf}.stack{font:700 12.5px ui-monospace,monospace}.border{fill:none;stroke-width:2;stroke-dasharray:14 10;opacity:.7;animation:dash 7s linear infinite}@keyframes dash{to{stroke-dashoffset:-192}}.float{animation:float 4.5s ease-in-out infinite}@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}.scan{animation:scan 3.2s ease-in-out infinite alternate}@keyframes scan{from{transform:translateY(-34px);opacity:.25}to{transform:translateY(38px);opacity:.95}}.tw{animation:tw 2.4s ease-in-out infinite alternate}@keyframes tw{from{opacity:.25}to{opacity:1}}.stack{fill:#ff7aa2}.border{stroke:#ff7aa2}.bgcam{animation:bgcam 11s ease-in-out infinite alternate}@keyframes bgcam{from{transform:translate(18px,8px) scale(1.02)}to{transform:translate(-22px,-10px) scale(1.1)}}</style>
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111a2a"/><stop offset="1" stop-color="#070b13"/></linearGradient>
 <radialGradient id="glow" cx="50%" cy="38%" r="55%"><stop offset="0" stop-color="#ff7aa2" stop-opacity=".34"/><stop offset="1" stop-color="#ff7aa2" stop-opacity="0"/></radialGradient>
 <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter></defs>
-<rect class="bg" width="390" height="270" rx="24"/><rect width="390" height="270" rx="24" fill="url(#glow)"/><rect class="border" x="8" y="8" width="374" height="254" rx="20"/>
-<g class="float">
+<rect class="bg" width="390" height="270" rx="24"/><rect class="bgcam" x="-40" y="-30" width="470" height="330" rx="24" fill="url(#glow)"/><rect class="border" x="8" y="8" width="374" height="254" rx="20"/>
+<g class="float" transform="translate(-18,-8) scale(1.12)">
 <rect x="92" y="62" width="206" height="112" rx="22" fill="#241423" stroke="#ff7aa2" stroke-width="4"/>
 <path d="M148 62 L168 38 H222 L242 62Z" fill="#241423" stroke="#ff7aa2" stroke-width="4" stroke-linejoin="round"/>
 <circle cx="195" cy="118" r="42" fill="#0d1320" stroke="#ff7aa2" stroke-width="5"/>
@@ -11,4 +11,4 @@
 <circle cx="195" cy="118" r="12" fill="#070b13"/><circle cx="184" cy="106" r="6" fill="#fff3dc" opacity=".85"/>
 <circle class="tw" cx="266" cy="86" r="7" fill="#fff3dc"/><rect x="112" y="82" width="34" height="10" rx="5" fill="#ff7aa2" opacity=".75"/>
 <path d="M126 154 h42 M228 154 h42" stroke="#cfcabf" stroke-width="5" stroke-linecap="round" opacity=".65"/>
-</g><text class="title" x="28" y="196">CUPID Photobooth</text><text class="desc" x="28" y="222">Photo strips in the browser</text><text class="stack" x="28" y="248">Canvas · Camera · Netlify</text></svg>
+</g><text class="title" x="28" y="238">CUPID Photobooth</text></svg>
